@@ -1,0 +1,289 @@
+/* FONT & BODY */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  color: #333;
+  /* BACKGROUND UTAMA: Gradasi Atas & Bawah */
+  background: linear-gradient(
+    to bottom,
+    #c9a86a 0%,      /* Warna Emas Atas */
+    transparent 40%, /* Transparan di tengah */
+    transparent 60%, /* Transparan di tengah */
+    #c9a86a 100%     /* Warna Emas Bawah */
+  );
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow-x: hidden;
+}
+
+/* COVER */
+#cover {
+  position: fixed;
+  width: 100%;
+  height: 100vh;
+  background: linear-gradient(135deg, #c9a86a, #f0ebe3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+}
+
+.cover-box {
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  color: #333;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  position: relative;
+}
+
+.cover-box::before {
+  content: "🕌";
+  font-size: 50px;
+  display: block;
+  margin-bottom: 15px;
+  color: #c9a86a;
+}
+
+.cover-box::after {
+  content: "✦ ✦ ✦";
+  display: block;
+  margin-top: 15px;
+  color: #c9a86a;
+  letter-spacing: 5px;
+}
+
+/* BUTTON */
+button {
+  padding: 12px 30px;
+  border: none;
+  border-radius: 30px;
+  background: #c9a86a;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+button:hover {
+  background: #b89350;
+  transform: scale(1.05);
+}
+
+#mute-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: rgba(201, 168, 106, 0.8);
+  color: white;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  font-size: 24px;
+  z-index: 200;
+  cursor: pointer;
+}
+
+/* KONTEN UTAMA (BACKGROUND MASJID) */
+#content {
+  display: none;
+  /* Background Gambar Masjid/Motif */
+  background-image: url('https://img.freepik.com/free-vector/islamic-pattern-background_1017-26666.jpg'); /* Ganti URL ini dengan foto masjid Anda */
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; /* Agar gambar diam saat discroll */
+  min-height: 100vh;
+  position: relative;
+}
+
+/* Overlay Putih Transparan agar tulisan terbaca */
+#content::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.85); /* Putih transparan 85% */
+  z-index: 0;
+}
+
+/* Agar konten di atas overlay */
+#content > section {
+  position: relative;
+  z-index: 1;
+}
+
+/* HERO */
+.hero {
+  padding: 80px 20px;
+  background: transparent; /* Background putih dihapus karena sudah ada overlay #content */
+  position: relative;
+}
+
+.hero-img {
+  width: 200px;
+  border-radius: 100%;
+  border: 6px solid #c9a86a;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2), 0 0 30px rgba(201, 168, 106, 0.5), 0 0 60px rgba(201, 168, 106, 0.3);
+  margin: 20px 0;
+}
+
+.hero h1 {
+  color: #b38b59;
+}
+
+/* ORNAMEN HERO */
+.hero::before {
+  content: "☪";
+  position: absolute;
+  left: 15%;
+  top: 30%;
+  font-size: 40px;
+  color: #c9a86a;
+  animation: kelip 3s infinite;
+}
+
+.hero::after {
+  content: "✦";
+  position: absolute;
+  right: 15%;
+  top: 30%;
+  font-size: 30px;
+  color: #c9a86a;
+  animation: kelip 2s infinite;
+}
+
+@keyframes kelip {
+  0% { opacity: 1; }
+  50% { opacity: 0.4; }
+  100% { opacity: 1; }
+}
+
+/* EVENT */
+.event {
+  padding: 70px 20px;
+  background: transparent; /* Transparan karena background utama sudah di #content */
+}
+
+.card {
+  background: white; /* Kartu tetap putih agar kontras */
+  padding: 30px;
+  max-width: 400px;
+  margin: auto;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  border: 2px solid #c9a86a;
+}
+
+/* COUNTDOWN */
+.countdown {
+  padding: 70px 20px;
+  background: transparent;
+}
+
+#timer {
+  font-size: 30px;
+  font-weight: bold;
+  color: #b38b59;
+  background: rgba(201, 168, 106, 0.2);
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 15px;
+}
+
+/* GALERI */
+.gallery {
+  padding: 70px 20px;
+  background: transparent;
+}
+
+.gallery-box {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.gallery-box img {
+  width: 200px;
+  border-radius: 10px;
+  transition: 0.4s;
+  animation: elegantFloat 4s ease-in-out infinite;
+  border: 3px solid #c9a86a;
+}
+
+.gallery-box img:hover {
+  transform: scale(1.15);
+  z-index: 10;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+@keyframes elegantFloat {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0); }
+}
+
+.gallery-box img:nth-child(2) { animation-delay: 1s; }
+.gallery-box img:nth-child(3) { animation-delay: 2s; }
+
+/* LOKASI */
+.location {
+  padding: 70px 20px;
+  background: transparent;
+}
+
+iframe {
+  width: 90%;
+  height: 300px;
+  border-radius: 10px;
+  border: none;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* FOOTER */
+footer {
+  background: #b38b59;
+  color: white;
+  padding: 40px;
+  margin-top: 50px;
+}
+
+/* ANIMASI SECTION */
+section {
+  animation: fadeUp 1s ease;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ORNAMEN MASJID MINI */
+.masjid-mini {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  font-size: 50px;
+  color: #c9a86a;
+  animation: kelip 4s infinite;
+}
+
+/* BINTANG BERGERAK */
+.star {
+  position: fixed;
+  top: -50px;
+  font-size: 20px;
+  color: #c9a86a;
+  animation: jatuh 8s linear infinite;
+}
+
+@keyframes jatuh {
+  0% { transform: translateY(-50px); opacity: 0; }
+  30% { opacity: 1; }
+  100% { transform: translateY(800px); opacity: 0; }
+}

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Undangan Walimatul Khitan</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- BINTANG JATUH -->
+<div id="stars"></div>
+
+<!-- COVER -->
+<div id="cover">
+  <div class="cover-box">
+    <h3>Undangan</h3>
+    <h1>Walimatul Khitan</h1>
+    <p>Kepada</p>
+    <h2>Ibu Siti</h2>
+    <!-- Perbaiki typo di sini: ope nInvitation -> openInvitation -->
+    <button onclick="openInvitation()">Buka Undangan</button>
+  </div>
+</div>
+
+<!-- KONTEN UTAMA (Background Masjid) -->
+<div id="content">
+  
+  <section class="hero">
+    <div class="moon">☪</div>
+    <h1 class="fadeText">Assalamu'alaikum</h1>
+    <h2 class="fadeText" style="animation-delay: 2s;">Selamat datang di Walimatul Khitan</h2>
+    <h3 class="fadeText" style="animation-delay: 4s;">Ananda: Andika Sastra Geutama</h3>
+    <p class="fadeText" style="animation-delay: 6s;">Putra dari Bapak Asep & Ibu Pipit</p>
+    <img src="foto2.jpeg" class="hero-img">
+  </section>
+
+  <section class="event">
+    <h2>Detail Acara</h2>
+    <div class="card">
+      <p><b>Hari</b> : Minggu</p>
+      <p><b>Tanggal</b> : 10 Agustus 2026</p>
+      <p><b>Jam</b> : 09:00 WIB</p>
+      <p><b>Tempat</b> : Kediaman Kami</p>
+    </div>
+  </section>
+
+  <section class="countdown">
+    <h2>Menuju Acara</h2>
+    <div id="timer"></div>
+  </section>
+
+  <section class="gallery">
+    <h2>Galeri</h2>
+    <div class="gallery-box">
+      <img src="foto.jpg">
+      <img src="foto1.jpg">
+      <img src="foto3.jpeg">
+    </div>
+  </section>
+
+  <section class="location">
+    <h2>Lokasi</h2>
+    <iframe src="https://maps.google.com/maps?q=bandung&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+  </section>
+
+  <footer>
+    <p>Terima kasih atas doa dan kehadirannya</p>
+  </footer>
+</div>
+
+<audio id="music" src="musik.mp3"></audio>
+<script src="script.js"></script>
+</body>
+</html>
